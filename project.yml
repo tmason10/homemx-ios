@@ -1,0 +1,41 @@
+name: HomeMX
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "26.4"
+
+targets:
+  HomeMX:
+    type: application
+    platform: iOS
+    sources:
+      - HomeMX
+    dependencies:
+      - sdk: UserNotifications.framework
+      - sdk: PhotosUI.framework
+      - sdk: Security.framework
+    settings:
+      base:
+        INFOPLIST_FILE: HomeMX/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.homemx
+        MARKETING_VERSION: "2.0.0"
+        CURRENT_PROJECT_VERSION: 2
+        SWIFT_VERSION: "6.0"
+        DEVELOPMENT_TEAM: XQ9LMSCFUN
+        CODE_SIGN_STYLE: Automatic
+    info:
+      path: HomeMX/Info.plist
+      properties:
+        CFBundleDisplayName: HOME Mx
+        CFBundleName: HomeMX
+        CFBundleShortVersionString: "2.0.0"
+        CFBundleVersion: "2"
+        UILaunchScreen: {}
+        NSCameraUsageDescription: "HOME Mx uses your camera to photograph maintenance items during visits."
+        NSPhotoLibraryUsageDescription: "HOME Mx needs photo library access to attach photos to service requests."
+        NSLocationWhenInUseUsageDescription: "HOME Mx uses your location to detect when technicians arrive at properties."
+        NSLocationAlwaysAndWhenInUseUsageDescription: "HOME Mx monitors your location in the background to automatically clock you in at properties."
+        UIBackgroundModes:
+          - remote-notification
+          - location
